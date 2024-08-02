@@ -7,5 +7,3 @@ There are multiple components to this:
 * `.github/workflows/test-integrations-*.yml` are the resulting workflow configuration YAMLs
 
 If you update any of the components without keeping the rest in sync, for instance by making a change in one of the `test-integrations-*.yml` files that is not reflected in the templates in `scripts/split-tox-gh-actions/templates`, CI will error out as it actually checks if everything is in sync, meaning it runs the `split-tox-gh-actions.py` script and compares the result with the committed YAMLs.
-
-Currently, each test group consists of two subgroups: one for tests against pinned versions, and one for tests against the latest available framework version.
