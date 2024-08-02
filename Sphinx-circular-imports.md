@@ -1,6 +1,6 @@
 ## Problem
 
-`sphinx` (run as part of `make apidocs` sometimes has cryptic circular import errors and causes CI to fail. This is because we run it with `TYPE_CHECKING` and while `mypy` statically checks types, `sphinx`  is dynamic and thus introduces circularity into type checking which is normally ok.
+`sphinx` (run as part of `make apidocs`) sometimes has cryptic circular import errors and causes CI to fail. This is because we run it with `TYPE_CHECKING` and while `mypy` statically checks types, `sphinx`  is dynamic and thus introduces circularity into type checking which is normally ok.
 
 ```python
 sphinx.errors.SphinxWarning: autodoc: failed to import function 'api.capture_event' from module 'sentry_sdk'; the following exception was raised:
